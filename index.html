@@ -1232,7 +1232,7 @@
       var CA_MAX         = 6;       // max chromatic aberration on titles (px)
       var CA_GAIN        = 110;     // |scroll velocity| -> CA (px)
       var DEPTH_T        = 0.60;    // cards with front-factor below this get atmospheric blur
-      var DEPTH_BLUR_MAX = 4;       // max blur (px) for the farthest cards
+      var DEPTH_BLUR_MAX = 6;       // max blur (px) for the farthest cards
       var DEPTH_DIM_MIN  = 0.60;    // min brightness for the farthest cards
 
       function nowMs(){ return (window.performance && performance.now) ? performance.now() : Date.now(); }
@@ -1485,7 +1485,7 @@
           var cosv = Math.cos(world * Math.PI / 180);
           var t    = (cosv + 1) / 2;
           var scaleH = 0.62 + 0.38 * Math.pow(t, 2.4);
-          var opH    = 0.06 + 0.94 * Math.pow(t, 3);
+          var opH    = 0.06 + 0.94 * Math.pow(t, 3.8);
 
           var frontAng = -spin;
           var A = c.ang + norm180(frontAng - c.ang) * c.hv;
